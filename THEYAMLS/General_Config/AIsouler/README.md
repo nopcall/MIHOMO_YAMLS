@@ -8,21 +8,21 @@
 
 | 特性 | `mihomoconfig.yaml` | `mihomoConfigLite.yaml` |
 | :--- | :--- | :--- |
-| **大小** | 27.2 KB | 18.4 KB |
+| **大小** | 24.8 KB | 18.4 KB |
 | **混合端口** | 7890 | 7890 |
 | **面板地址** | 127.0.0.1:9090 | 127.0.0.1:9090 |
 | **运行模式** | rule | rule |
 | **TUN** | ✅ | ✅ |
-| **策略组** | **46** | **28** |
-| **规则数** | **50** | **25** |
+| **策略组** | **39** | **28** |
+| **规则数** | **53** | **25** |
 
 ## 📄 配置详情
 
 #### 📝 mihomoconfig.yaml
-- **路径**: `mihomoconfig.yaml` | **大小**: 27.2 KB | [查看源码](https://github.com/nopcall/MIHOMO_YAMLS/blob/main/THEYAMLS/General_Config/AIsouler/mihomoconfig.yaml)
+- **路径**: `mihomoconfig.yaml` | **大小**: 24.8 KB | [查看源码](https://github.com/nopcall/MIHOMO_YAMLS/blob/main/THEYAMLS/General_Config/AIsouler/mihomoconfig.yaml)
 - **模式**: rule | **TUN**: ✅ | **IPv6**: ✅
 <details>
-<summary>🔍 策略组 (46个)</summary>
+<summary>🔍 策略组 (39个)</summary>
 
 | 名称 | 类型 |
 | :--- | :--- |
@@ -40,13 +40,13 @@
 | 👆 Steam | `select` |
 | 👆 TikTok | `select` |
 | 👆 Twitter | `select` |
-| 👆 Reddit | `select` |
 | 👆 Meta | `select` |
-| 👆 Line | `select` |
 | 👆 Netflix | `select` |
 | 👆 Emby | `select` |
-| 👆 PikPak | `select` |
-| ... | 还有 26 个 |
+| 👆 Spotify | `select` |
+| 👆 AdBlock | `select` |
+| 👆 漏网之鱼 | `select` |
+| ... | 还有 19 个 |
 </details>
 
 #### 📝 mihomoConfigLite.yaml
